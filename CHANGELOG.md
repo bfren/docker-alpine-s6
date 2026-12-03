@@ -9,8 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- Base image updated to `bfren/alpine` [4.0.4](https://github.com/bfren/docker-alpine/blob/v4.0.4/CHANGELOG.md),
-  which adds `bf pkg install --fallback-revision` and `bf pkg installed`.
+- Base image updated to `bfren/alpine` [4.0.5](https://github.com/bfren/docker-alpine/blob/v4.0.5/CHANGELOG.md),
+  which adds `bf pkg install --fallback-revision` and `bf pkg installed`. 4.0.4 is skipped: its Alpine 3.21 to 3.24
+  images have no BusyBox `envdir`, which this image needs to build.
 
 ## [7.0.3] - 2026-11-25
 
