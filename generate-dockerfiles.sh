@@ -4,7 +4,7 @@ set -euo pipefail
 
 docker pull bfren/alpine
 
-BASE_VERSION="4.0.4"
+BASE_VERSION="4.0.5"
 S6_VERSION="3.2.3.2"
 echo "Base: ${BASE_VERSION}"
 
