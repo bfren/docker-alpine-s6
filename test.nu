@@ -8,6 +8,7 @@ const alpine_branches = [
     "3.22"
     "3.23"
     "3.24"
+    "3.25"
 ]
 
 # Run test suite for image
