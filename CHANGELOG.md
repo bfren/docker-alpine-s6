@@ -5,6 +5,19 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [7.1.0] - 2026-12-05
+
+### Added
+
+- Alpine 3.25 (3.25.0), tagged `alpine3.25`, `alpine3.25-7.1` and so on.
+
+### Changed
+
+- Base image updated to `bfren/alpine` [4.1.0](https://github.com/bfren/docker-alpine/blob/v4.1.0/CHANGELOG.md),
+  which adds Alpine 3.25 and moves to BusyBox 1.38.0.
+- `latest`, `7`, `7.1` and `7.1.0` are now built on Alpine 3.25 instead of 3.24. To stay on 3.24, use the
+  `alpine3.24` tags.
+
 ## [7.0.4] - 2026-12-03
 
 ### Changed
@@ -67,6 +80,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Breaking:** images for Alpine 3.15, 3.16, 3.17, 3.18 and 3.19 are no longer built. Supported versions are now
   Alpine 3.20 to 3.24.
 
+[7.1.0]: https://github.com/bfren/docker-alpine-s6/compare/v7.0.4...v7.1.0
 [7.0.4]: https://github.com/bfren/docker-alpine-s6/compare/v7.0.3...v7.0.4
 [7.0.3]: https://github.com/bfren/docker-alpine-s6/compare/v7.0.2...v7.0.3
 [7.0.2]: https://github.com/bfren/docker-alpine-s6/compare/v7.0.1...v7.0.2
