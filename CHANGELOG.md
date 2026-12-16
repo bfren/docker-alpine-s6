@@ -5,6 +5,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [7.1.1] - 2026-12-16
+
+### Changed
+
+- Alpine 3.25 is updated to [3.25.1](https://alpinelinux.org/posts/alpine-3.25.1-released/), so the `alpine3.25` tags
+  move to it and it is published as `alpine3.25.1`.
+
+### Security
+
+- Base image updated to `bfren/alpine` [4.1.1](https://github.com/bfren/docker-alpine/blob/v4.1.1/CHANGELOG.md),
+  which fixes a use-after-free in BusyBox `awk` (CVE-2026-38753).
+
 ## [7.1.0] - 2026-12-05
 
 ### Added
@@ -80,6 +92,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Breaking:** images for Alpine 3.15, 3.16, 3.17, 3.18 and 3.19 are no longer built. Supported versions are now
   Alpine 3.20 to 3.24.
 
+[7.1.1]: https://github.com/bfren/docker-alpine-s6/compare/v7.1.0...v7.1.1
 [7.1.0]: https://github.com/bfren/docker-alpine-s6/compare/v7.0.4...v7.1.0
 [7.0.4]: https://github.com/bfren/docker-alpine-s6/compare/v7.0.3...v7.0.4
 [7.0.3]: https://github.com/bfren/docker-alpine-s6/compare/v7.0.2...v7.0.3
