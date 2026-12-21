@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [7.1.2] - 2026-12-21
+
+### Changed
+
+- Base image updated to `bfren/alpine` [4.1.2](https://github.com/bfren/docker-alpine/blob/v4.1.2/CHANGELOG.md),
+  which moves to Nushell 0.118.0. Your own Nushell scripts may need changes - see that changelog.
+
 ## [7.1.1] - 2026-12-16
 
 ### Changed
@@ -92,6 +99,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Breaking:** images for Alpine 3.15, 3.16, 3.17, 3.18 and 3.19 are no longer built. Supported versions are now
   Alpine 3.20 to 3.24.
 
+[7.1.2]: https://github.com/bfren/docker-alpine-s6/compare/v7.1.1...v7.1.2
 [7.1.1]: https://github.com/bfren/docker-alpine-s6/compare/v7.1.0...v7.1.1
 [7.1.0]: https://github.com/bfren/docker-alpine-s6/compare/v7.0.4...v7.1.0
 [7.0.4]: https://github.com/bfren/docker-alpine-s6/compare/v7.0.3...v7.0.4
