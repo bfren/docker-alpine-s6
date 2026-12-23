@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [7.1.3] - 2026-12-23
+
+### Changed
+
+- Base image updated to `bfren/alpine` [4.1.4](https://github.com/bfren/docker-alpine/blob/v4.1.4/CHANGELOG.md),
+  which includes `tzdata`, so setting `BF_TZ` no longer needs network access when the container starts.
+
 ## [7.1.2] - 2026-12-21
 
 ### Changed
@@ -99,6 +106,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Breaking:** images for Alpine 3.15, 3.16, 3.17, 3.18 and 3.19 are no longer built. Supported versions are now
   Alpine 3.20 to 3.24.
 
+[7.1.3]: https://github.com/bfren/docker-alpine-s6/compare/v7.1.2...v7.1.3
 [7.1.2]: https://github.com/bfren/docker-alpine-s6/compare/v7.1.1...v7.1.2
 [7.1.1]: https://github.com/bfren/docker-alpine-s6/compare/v7.1.0...v7.1.1
 [7.1.0]: https://github.com/bfren/docker-alpine-s6/compare/v7.0.4...v7.1.0

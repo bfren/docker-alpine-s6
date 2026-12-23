@@ -127,10 +127,10 @@ Images are published to Docker Hub (`bfren/alpine-s6`) and Quay.io (`quay.io/bfr
 | `alpineX.Y`                   | `alpine3.25`         | You want the latest image for an Alpine version       |
 | `alpineX.Y-MAJOR`             | `alpine3.25-7`       | You want updates, but not breaking changes            |
 | `alpineX.Y-MINOR`             | `alpine3.25-7.1`     | You want fixes only - **recommended for building on** |
-| `alpineX.Y-VERSION`           | `alpine3.25-7.1.2`   | You want to pin this image exactly                    |
+| `alpineX.Y-VERSION`           | `alpine3.25-7.1.3`   | You want to pin this image exactly                    |
 | `alpineX.Y.Z`                 | `alpine3.25.1`       | You want an exact Alpine release                      |
-| `alpineX.Y.Z-VERSION`         | `alpine3.25.1-7.1.2` | You want to pin both                                  |
-| `latest`, `7`, `7.1`, `7.1.2` |                      | As above, on the newest Alpine version                |
+| `alpineX.Y.Z-VERSION`         | `alpine3.25.1-7.1.3` | You want to pin both                                  |
+| `latest`, `7`, `7.1`, `7.1.3` |                      | As above, on the newest Alpine version                |
 
 A new `MAJOR` version means a breaking change. Before moving to one, read the [changelog](CHANGELOG.md), where each breaking change is marked **Breaking**.
 
